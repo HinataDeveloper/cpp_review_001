@@ -1,0 +1,10 @@
+{
+    "C_Cpp.default.compilerPath": "/usr/bin/g++",
+    "cSpell.words": [
+        "Chikao",
+        "hinata",
+        "Hoobakht",
+        "ramin"
+    ],
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools"
+}
