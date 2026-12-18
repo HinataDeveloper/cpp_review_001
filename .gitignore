@@ -38,7 +38,7 @@
 *.app
 
 # Other text files
-*.txt
+# *.txt
 *.user
 
 # eclipse setting files
