@@ -1,2 +1,3 @@
-# cpp_review_001
-Review: Learning C++ Programming Lnaguage
+# Review: Learning C++ Programming Lnaguage
+
+## You can find all my practices in snapshots folder
