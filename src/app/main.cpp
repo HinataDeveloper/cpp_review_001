@@ -1,23 +1,20 @@
 #include <iostream>
+#include <string>
+#include <sys/types.h>
 
 int main()
 {
-        int first {4873};
-        int second {9473};
-        
-        std::cout << "cout: value of first is: " << first << std::endl;
-        std::cout << "cout: value of second is: " << second << std::endl;
-        std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~" << std::endl;
+	uint age{};
+	std::string name{};
 
-        std::cerr << "cerr: value of first is: " << first << std::endl;
-        std::cerr << "cerr: value of second is: " << second << std::endl;
-        std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~" << std::endl;
+	std::cout << "enter your name: ";
+	std::cin >> name;
+	std::cout << "enter your age: ";
+	std::cin >> age;
 
-        std::clog << "clog: value of first is: " << first << std::endl;
-        std::clog << "clog: value of second is: " << second << std::endl;
-        std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~" << std::endl;
-        
-        
+	std::cout << "name is: " << name << std::endl;
+	std::cout << "age is: " << age << std::endl;
+
 	std::cout << "\nThe End ...\n" << std::endl;
 	return 0;
 }
