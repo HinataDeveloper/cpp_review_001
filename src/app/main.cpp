@@ -1,29 +1,26 @@
 /*
-    2026-12-19 18:12:41
+    2026-12-19 20:00:27
     Linux fedora 7.3.7-300.fc45.x86_64
     Thread model: posix
     gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC)
 */
 
-#include <chrono>
+#include <iomanip>
 #include <iostream>
-#include <ostream>
-#include <thread>
 
 int main()
 {
-	std::cout << "this is message one ... -> ";
-	std::this_thread::sleep_for(std::chrono::seconds(3));
-	
-	std::cout << "this is message two ... -> ";
-	std::this_thread::sleep_for(std::chrono::seconds(3));
-	
-	std::cout << "this is message three ... -> ";
-	std::this_thread::sleep_for(std::chrono::seconds(3));
+	constexpr int min{ 0 };
+	constexpr int max{ 12 };
+	int counter{ 0 };
+	int width{ 12 };
 
-	std::flush(std::cout);
+	for (int i{ min }; i < max; ++i) {
+		std::cout << counter++ << std::setw(width);
+		std::cout << counter++ << std::setw(width);
+		std::cout << counter++ << '\n';
+	}
 
-	std::this_thread::sleep_for(std::chrono::seconds(3));
 	std::cout << "\nThe End ...\n" << std::endl;
 	return 0;
 }
