@@ -10,5 +10,16 @@ words = [
     "MVC",
     "Ramin",
     "Hoobakht",
-    "iomanip"
+    "iomanip",
+    "plog",
+    "perr",
+    "eln",
+    "cin",
+    "pph",
+    "ppj",
+    "ppl",
+    "ppx",
+    "ppy",
+    "ppf",
+    "ppe",
 ]
