@@ -61,7 +61,7 @@ endif()
 # Source files
 set(SOURCES
     src/app/main.cpp
-    # src/util/util.cpp
+    src/util/util.cpp
 )
 
 add_executable(${PROJECT_NAME} ${SOURCES})
