@@ -1,44 +1,32 @@
 /*
-    2026-12-20 03:20:36
+    2026-12-20 09:47:09
     Linux fedora 7.3.7-300.fc45.x86_64
     Thread model: posix
     gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC)
 */
 
-#include <ios>
 #include <iostream>
+#include <limits>
+
+using ulli = unsigned long long int;
+using ldbl = long double;
 
 int main()
 {
-	double var_one{ 144.36 };
-	double var_two{ 36.59 };
-	double var_three{ 79.12 };
-	double var_four{ 87.55 };
-	double var_five{ 11.10 };
+	std::cout << "int max is: " << std::numeric_limits<int>::max() << '\n';
+	std::cout << "int max is: " << std::numeric_limits<int>::min() << '\n';
+	std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n";
 
-	std::cout << "value of var_one is: " << var_one << '\n';
-	std::cout << "value of var_two is: " << var_two << '\n';
-	std::cout << "value of var_three is: " << var_three << '\n';
-	std::cout << "value of var_four is: " << var_four << '\n';
-	std::cout << "value of var_five is: " << var_five << '\n';
-	std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n";
+	std::cout << "unsigned long long int max is: " << std::numeric_limits<ulli>::max() << '\n';
+	std::cout << "unsigned long long int max is: " << std::numeric_limits<ulli>::min() << '\n';
+	std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n";
 
-	std::cout << std::showpoint;
-	std::cout << "value of var_one is: " << var_one << '\n';
-	std::cout << "value of var_two is: " << var_two << '\n';
-	std::cout << "value of var_three is: " << var_three << '\n';
-	std::cout << "value of var_four is: " << var_four << '\n';
-	std::cout << "value of var_five is: " << var_five << '\n';
-	std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n";
+	std::cout << "long double max is: " << std::numeric_limits<ldbl>::max() << '\n';
+	std::cout << "long double max is: " << std::numeric_limits<ldbl>::min() << '\n';
+	std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n";
 
-	std::cout << std::noshowpoint;
-	std::cout << "value of var_one is: " << var_one << '\n';
-	std::cout << "value of var_two is: " << var_two << '\n';
-	std::cout << "value of var_three is: " << var_three << '\n';
-	std::cout << "value of var_four is: " << var_four << '\n';
-	std::cout << "value of var_five is: " << var_five << '\n';
-	std::cout << "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n";
 
+	
 	std::cout << "\nThe End ...\n" << std::endl;
 	return 0;
 }
