@@ -1,5 +1,5 @@
 /*
-    2026-12-20 11:03:55
+    2026-12-20 20:09:17
     Linux fedora 7.3.7-300.fc45.x86_64
     Thread model: posix
     gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC)
@@ -11,22 +11,21 @@
 
 int main()
 {
-	const unsigned int earth_radius_km_one{ 6731 };
-	const unsigned int earth_radius_km_two(6731);
-	const unsigned int earth_radius_km_three = 6731;
+	constexpr int raphael{ 25 };
+	std::cout << "value of raphael is: " << raphael << EL;
 
-	std::cout << "value of earth_radius_km_one: " << earth_radius_km_one
-		  << EL;
-	std::cout << "value of earth_radius_km_two: " << earth_radius_km_two
-		  << EL;
-	std::cout << "value of earth_radius_km_three: " << earth_radius_km_three
-		  << EL;
+	const int samuel{ 63 };
+	constexpr int daniel{ samuel * 10 };
+	std::cout << "value of samuel is: " << samuel << EL;
+	std::cout << "value of daniel is: " << daniel << EL;
+
+	int albert{ 700 };
+	std::cout << "value of albert is: " << albert << EL;
 
 	// encounter with compile time error
-	// because following variable is const
-	// earth_radius_km_one = 55223;
+	// because albert is non-const variable.
+	// constexpr int robert{ albert + 10 };
 
-	
 	std::cout << "\nThe End ...\n" << std::endl;
 	return 0;
 }
